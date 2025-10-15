@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arunthamizhan | Full Stack Developer</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/a2d04d6e52.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">A<span>T</span></div>
+    <nav class="navbar">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="home">
+    <div class="content">
+      <h1>Hello, I'm <span>Arunthamizhan</span></h1>
+      <h3>Full Stack Developer | Frontend Developer | Web Developer</h3>
+      <p>B.Tech Artificial Intelligence and Data Science student passionate about creating modern, responsive, and interactive web applications.</p>
+      <div class="buttons">
+        <a href="https://drive.google.com/file/d/1N0N7wFAy73HJYJxUI3K8rnRchRFdp4ms/view?usp=drivesdk" class="btn" target="_blank">View Resume</a>
+        <a href="#contact" class="btn secondary">Contact Me</a>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/arun-venkat2004" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/arun-thamizhan-v-020aa4257" target="_blank"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+    <div class="profile-pic">
+      <img src="photo.jpg" alt="Arunthamizhan">
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>I am a passionate <strong>Full Stack / Frontend Developer</strong> skilled in <strong>HTML, CSS, Bootstrap, JavaScript, React.js, Python, and SQL</strong>. I love building clean, responsive UI and turning ideas into practical web solutions. Currently pursuing B.Tech, I combine academic learning with hands-on projects to deliver user-centered applications.</p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card">HTML</div>
+      <div class="skill-card">CSS</div>
+      <div class="skill-card">JavaScript</div>
+      <div class="skill-card">React.js</div>
+      <div class="skill-card">Python</div>
+      <div class="skill-card">SQL</div>
+      <div class="skill-card">Bootstrap</div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <h3>Age Calculator</h3>
+        <p>A modern, responsive Age Calculator built using HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="project-card">
+        <h3>Podcast Webpage</h3>
+        <p>Responsive podcast landing page with episode listing and audio integration.</p>
+      </div>
+      <div class="project-card">
+        <h3>HTML Mini Projects</h3>
+        <p>Collection of beginner-level HTML/CSS projects demonstrating clean UI design.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>Let's collaborate on something amazing! Reach out for internships, projects, or freelance work.</p>
+    <a href="mailto:arunthamizhan@example.com" class="btn">Email Me</a>
+  </section>
+</body>
+</html>
+
+/* Reset & Global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  scroll-behavior: smooth;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #00ffc3;
+}
+
+.logo span {
+  color: #fff;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #00ffc3;
+}
+
+/* Home */
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100vh;
+  padding: 140px 80px 60px;
+}
+
+.content {
+  max-width: 600px;
+}
+
+.content h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.content h1 span {
+  color: #00ffc3;
+}
+
+.content h3 {
+  font-size: 1.2rem;
+  color: #ccc;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.btn {
+  display: inline-block;
+  margin-right: 10px;
+  padding: 12px 28px;
+  background: #00ffc3;
+  color: #0b1220;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #00d1a6;
+}
+
+.secondary {
+  background: transparent;
+  border: 2px solid #00ffc3;
+  color: #00ffc3;
+}
+
+.secondary:hover {
+  color: #0b1220;
+  background: #00ffc3;
+}
+
+.socials {
+  margin-top: 20px;
+}
+
+.socials a {
+  color: #00ffc3;
+  font-size: 1.5rem;
+  margin-right: 15px;
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  color: #fff;
+}
+
+.profile-pic img {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  border: 4px solid #00ffc3;
+  box-shadow: 0 0 30px #00ffc3;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.profile-pic img:hover {
+  transform: scale(1.05);
+}
+
+/* Sections */
+section {
+  padding: 100px 60px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  color: #00ffc3;
+  font-weight: 700;
+}
+
+/* Skills */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 20px;
+}
+
+.skill-card {
+  padding: 22px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.skill-card:hover {
+  background: #00ffc3;
+  color: #0b1220;
+  transform: translateY(-5px);
+}
+
+/* Projects */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.project-card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 22px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  background: #00ffc3;
+  transform: scale(1.05);
+  color: #0b1220;
+}
+
+/* Contact */
+.contact p {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+/* Footer */
+.footer {
+  background: rgba(0,0,0,0.4);
+  padding: 20px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+/* Typing animation */
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+.content h1 span {
+  display: inline-block;
+  border-right: 3px solid #00bcd4;
+  white-space: nowrap;
+  overflow: hidden;
+  width: 0;
+  animation: typing 2s steps(20, end) forwards, blink 0.7s step-end infinite;
+}
+
+.content h1 {
+  overflow: hidden;
+}
+
+/* Fade-in animation for paragraphs */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.content p, .content h3, .buttons, .socials {
+  opacity: 0;
+  animation: fadeIn 1s forwards;
+  animation-delay: 2s; /* Adjust timing after typing effect */
+}
+
+.buttons a {
+  animation-delay: 2.2s;
+}
+
+.socials a {
+  animation-delay: 2.5s;
+}
+
+
